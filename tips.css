@@ -1,0 +1,100 @@
+/* ── Reset & Base ─────────────────────────────── */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #0f1117;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #e8e8e8;
+}
+
+/* ── Card ─────────────────────────────────────── */
+.card {
+    background: #1c1f2b;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* ── Heading ──────────────────────────────────── */
+h1 {
+    font-size: 1.6rem;
+    font-weight: normal;
+    letter-spacing: -0.02em;
+    margin-bottom: 1.75rem;
+    color: #f0f0f0;
+}
+
+/* ── Form Fields ──────────────────────────────── */
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+}
+
+label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #888;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 1.5px solid #2e3244;
+    border-radius: 7px;
+    background: #13161f;
+    color: #e8e8e8;
+    outline: none;
+    transition: border-color 0.15s;
+}
+
+input[type="number"]:focus,
+select:focus {
+    border-color: #5b6aff;
+    background: #13161f;
+}
+
+/* ── Button ───────────────────────────────────── */
+button {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    font-size: 0.85rem;
+    font-family: inherit;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    background: #5b6aff;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+button:hover {
+    background: #7480ff;
+}
+
+/* ── Result ───────────────────────────────────── */
+#result {
+    margin-top: 1.5rem;
+    min-height: 1.5rem;
+    font-size: 1.05rem;
+    color: #e8e8e8;
+    text-align: center;
+}
